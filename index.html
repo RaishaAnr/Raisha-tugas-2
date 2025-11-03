@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grup K-Pop Favorite</title>
+  <style>
+    /* ==== GAYA UMUM ==== */
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: linear-gradient(to right, #ffe5ec, #f9d3ff);
+      color: #333;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #ffb6c1;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 2rem auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 15px;
+      padding: 1rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .card h2 {
+      font-size: 1.2rem;
+      margin-top: 0.8rem;
+      color: #ff69b4;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.85rem;
+      background-color: #ffb6c1;
+      color: white;
+      margin-top: 2rem;
+    }
+
+    /* ==== SEARCH ==== */
+    #searchBar {
+      display: block;
+      margin: 1rem auto;
+      padding: 0.6rem;
+      width: 80%;
+      max-width: 400px;
+      border: 2px solid #ff69b4;
+      border-radius: 20px;
+      outline: none;
+      text-align: center;
+      font-size: 1rem;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Daftar Grup K-Pop</h1>
+  </header>
+
+  <input type="text" id="searchBar" placeholder="Cari grup K-Pop..." />
+
+  <div class="container" id="groupContainer">
+    <!-- Kartu grup akan dimasukkan oleh JavaScript -->
+  </div>
+
+  <footer>
+    Dibuat oleh Raa 🐱 | © 2025
+  </footer>
+
+  <script>
+    // ==== DATA GRUP K-POP ====
+    const groups = [
+      {
+        name: "ENHYPEN",
+        img: "https://i.scdn.co/image/ab6761610000e5ebf8fcb7e911b589dc3cfb2c4c",
+        desc: "ENHYPEN adalah boy group asal Korea Selatan beranggotakan 7 orang, dibentuk melalui survival show 'I-LAND' di bawah BELIFT LAB."
+      },
+      {
+        name: "BTS",
+        img: "https://i.scdn.co/image/ab6761610000e5ebdbb4e7a6b0b1d4a9c6f5b7a5",
+        desc: "BTS (Bangtan Sonyeondan) adalah boy group beranggotakan 7 orang dari BigHit Entertainment yang debut tahun 2013 dan mendunia."
+      },
+      {
+        name: "BLACKPINK",
+        img: "https://i.scdn.co/image/ab6761610000e5eb27f
